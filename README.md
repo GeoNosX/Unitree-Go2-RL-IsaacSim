@@ -20,4 +20,4 @@ The policy was trained from scratch for 3,000 iterations.
 
 *(See attached video for the final gait visualization)*
 ### Locomotion Milestone (Model 5650)
-<video src="backward_walk.mp4" controls width="100%" max-width="600px"></video>
+<video src="robot_walk.mp4" controls width="100%" max-width="600px"></video>
