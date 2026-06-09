@@ -1,3 +1,7 @@
+
+
+
+
 # Unitree Go2 Reinforcement Learning in Isaac Sim
 
 ## Overview
@@ -24,3 +28,8 @@ The policy was trained from scratch for 3,000 iterations.
 
 https://github.com/user-attachments/assets/4162aca7-bbd6-40a5-9afa-17f722e030cb
 
+### Go2 is successfully learning to conquer the stairs (Model 8650)
+
+<img width="2531" height="1689" alt="stair_reward_plot" src="https://github.com/user-attachments/assets/a382e1e6-4b42-49aa-8302-460ada300324" />
+
+https://github.com/user-attachments/assets/d3828153-d8a8-4791-8ad3-d7127519ad59
